@@ -19,15 +19,22 @@
 
 ## 快速开始
 
-### 安装到 WorkBuddy
+### 通过 Agent Skills CLI 安装（推荐）
 
-将本技能复制到 WorkBuddy 技能目录：
+本技能已注册到 [Agent Skills](https://skills.sh) 开放生态，支持任意兼容 Agent Skills 的 AI 工具（Claude Code、Cursor、Codex、GitHub Copilot、Windsurf、VS Code 等）。
+
+```bash
+# 从 GitHub 直接安装（请将 YOUR_USERNAME 替换为你的 GitHub 用户名）
+npx skills add YOUR_USERNAME/service-appeal-report
+```
+
+### 手动安装到 WorkBuddy
 
 ```bash
 # macOS / Linux
 cp -r service-appeal-report ~/.workbuddy/skills/
 
-# 或项目级（推荐团队协作）
+# 或项目级
 cp -r service-appeal-report {你的项目}/.workbuddy/skills/
 ```
 
@@ -94,6 +101,22 @@ service-appeal-report/
 │   └── 服务申诉报告编撰范式总结.md     # 详细编撰范式总结文档
 └── README.md                         # 本文件
 ```
+
+## Agent Skills 生态
+
+本技能遵循 [Agent Skills](https://skills.sh) 开放规范，兼容 Claude Code、Cursor、Codex、GitHub Copilot、Windsurf、VS Code 等主流 AI 编程工具。
+
+- **规范文档**：https://github.com/vercel-labs/skills
+- **发现平台**：https://skills.sh
+
+### 技能规范
+
+| 规范项 | 说明 |
+|--------|------|
+| 技能名称 | `service-appeal-report` |
+| 技能格式 | Agent Skills `SKILL.md` 规范 |
+| 触发方式 | 自然语言关键词匹配 |
+| 支持平台 | 所有兼容 Agent Skills 的 AI 工具 |
 
 ## 许可
 

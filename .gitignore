@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# WorkBuddy / Agent
+.workbuddy/
+
+# Office temp files
+~$*
+*.tmp
+
+# Archives (optional, if you want to ignore large reference files)
+# *.zip
+# *.rar
